@@ -1,5 +1,4 @@
-#ifndef MODEL_CONFIG_H
-#define MODEL_CONFIG_H
+#pragma once
 
 #include <string> 
 #include <filesystem> 
@@ -28,4 +27,3 @@ namespace workbench {
         size_t generated_tokens{0}; 
     }; 
 }
-#endif
